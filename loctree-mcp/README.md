@@ -149,6 +149,6 @@ to Apache License 2.0 on 2030-04-13.
 ## More
 
 Full tool reference, recommended flow, and troubleshooting:
-[docs/integrations/mcp-server.md](https://github.com/Loctree/loctree-suite/blob/main/docs/integrations/mcp-server.md)
-(private monorepo; public issues/PRs for this crate belong on
+[docs/integrations/mcp-server.md](https://github.com/Loctree/loctree/blob/main/docs/integrations/mcp-server.md)
+(issues and pull requests for this crate belong in
 [Loctree/loctree-mcp](https://github.com/Loctree/loctree-mcp)).
